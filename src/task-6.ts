@@ -3,9 +3,9 @@ function loadFromStorage<T>(key: string, defaultValue: T): T {
     return saved === null ? defaultValue : JSON.parse(saved);
 }
 
-const theme: string = loadFromStorage("theme", "light");
-const volume: number = loadFromStorage("volume", 50);
-const favorites: string[] = loadFromStorage("favorites", []);
+const theme = loadFromStorage<string>("theme", "light");
+const volume = loadFromStorage<number>("volume", 50);
+const favorites= loadFromStorage<string[]>("favorites", []);
 
 favorites.push("Phone");
 
